@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f1024" />
+    <meta name="description" content="Tenebris Noctua: software engineer and open source creator. Roblox games, plugins and Luau libraries." />
+    <title>Noctua's Portfolio</title>
+    <!-- <link rel="icon" type="image/png" href="/images/logo.jpg" /> -->>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body class="antialiased">
+    <canvas id="stars" class="pointer-events-none fixed inset-0 -z-10 h-full w-full" aria-hidden="true"></canvas>
+
+    <!-- glossy top bar -->
+    <header class="font_medium sticky top-0 z-50 border-b border-white/10 bg-white/[0.04] shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-xl backdrop-saturate-150">
+      <div class="mx-auto flex h-[4.25rem] max-w-6xl items-center justify-between px-5">
+        <a href="#top" class="flex items-center gap-2.5 text-[1.6rem] tracking-tight">
+          <img src="/images/logo.jpg" alt="" class="h-8 w-8 object-contain" />
+          Tenebris Noctua
+        </a>
+        <nav class="hidden items-center gap-7 text-[1.4rem] text-muted md:flex">
+          <a class="hover:text-fg" href="#about">About</a>
+          <a class="hover:text-fg" href="#games">Games</a>
+          <a class="hover:text-fg" href="#plugins">Plugins</a>
+          <a class="hover:text-fg" href="#oss">OSS</a>
+          <a class="hover:text-fg" href="#contact">Contact</a>
+        </nav>
+        <a href="https://github.com/TenebrisNoctua" target="_blank" rel="noopener" class="btn btn-ghost !py-1.5 !text-[1.4rem]"><svg viewBox="0 0 16 16" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub ↗</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="mx-auto max-w-7xl px-5 pb-16 pt-20 md:pt-28">
+        <h1 class="font_title mx-auto max-w-none text-center text-7xl leading-[1.05] sm:text-9xl md:text-[12rem]">
+          Noctua
+        </h1>
+        <div id="about" class="mt-24 md:mt-32 grid items-center gap-10 md:grid-cols-[1.2fr_1.6fr] md:gap-8">
+          <div>
+            <h2 class="font_header text-3xl md:text-5xl">About me</h2>
+            <div class="mt-5 space-y-4 text-muted">
+              <p>Hello! I am Tenebris Noctua, a software engineer and a developer. I have been programming for over 8 years, and I have a passion for creating games and open source systems.</p>
+              <p>I have contributed to various projects across the Roblox ecosystem, and created open-source projects, plugins and tutorials. Above, you can read the projects I have created, or contributed to, each in their own category.</p>
+            </div>
+          </div>
+          <div class="relative aspect-[4/3] w-full">
+            <canvas id="three_body" class="h-full w-full" role="img" aria-label="Animation of a periodic solution to the three-body problem"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- Games -->
+      <section id="games" class="mx-auto max-w-7xl space-y-28 px-5 py-16">
+        <div id="games-list" class="space-y-28"></div>
+      </section>
+
+      <!-- Plugins -->
+      <section id="plugins" class="mx-auto max-w-6xl px-5 py-16">
+        <h2 class="font_header text-4xl md:text-5xl">Plugins</h2>
+        <div id="plugins-list" class="mt-10 grid gap-5 md:grid-cols-2"></div>
+      </section>
+
+      <!-- OSS -->
+      <section id="oss" class="mx-auto max-w-6xl px-5 py-16">
+        <h2 class="font_header text-4xl md:text-5xl">OSS projects</h2>
+        <div id="oss-list" class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <!-- Other stuff & contact me -->
+      <section id="contact" class="mx-auto grid max-w-6xl gap-5 px-5 pb-24 pt-8 md:grid-cols-2">
+        <div class="rounded-3xl border border-line bg-surface/80 p-8 transition hover:-translate-y-0.5 hover:border-accent">
+          <h3 class="font_medium text-xl">Other contributions</h3>
+          <p class="mt-3 text-muted">
+            I also have other projects and contributions that are visible on my GitHub page. And on my Developer Forum page, I have created numerous tutorials about Roblox and Luau.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a class="btn btn-ghost" href="https://github.com/TenebrisNoctua" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub ↗</a>
+            <a class="btn btn-ghost" href="https://devforum.roblox.com/u/tenebrisnoctua/summary" target="_blank" rel="noopener">Devforum ↗</a>
+            <a class="btn btn-ghost" href="https://devforum.roblox.com/search?q=%40TenebrisNoctua%20%23resources%3Acommunity-tutorials%20in%3Acreated%20order%3Alatest" target="_blank" rel="noopener">Tutorials ↗</a>
+          </div>
+        </div>
+        <div class="rounded-3xl border border-line bg-surface/80 p-8 transition hover:-translate-y-0.5 hover:border-accent">
+          <h3 class="font_medium text-xl">Contact</h3>
+          <p class="mt-3 text-muted">
+            You can contact me through Developer Forum, Twitter, or Discord <span class="font-mono text-fg">@TenebrisNoctua</span> with a direct message. For commissions, pricing may vary.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a class="btn btn-primary" href="https://devforum.roblox.com/u/tenebrisnoctua/summary" target="_blank" rel="noopener">Devforum ↗</a>
+            <a class="btn btn-ghost" href="https://twitter.com/TenebrisNoctua" target="_blank" rel="noopener">Twitter ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
